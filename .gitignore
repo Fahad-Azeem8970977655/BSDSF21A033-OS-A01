@@ -1,0 +1,30 @@
+# ==========================================================
+# Feature-1: Project Scaffold
+# Ignore build output from src/, include/, lib/, bin/, obj/
+# ==========================================================
+
+# Object files
+*.o
+
+# Static libraries
+*.a
+
+# Shared libraries
+*.so
+
+# Executables in bin/
+bin/*
+
+# Object files in obj/
+obj/*
+
+# Library build outputs
+lib/*.a
+lib/*.so
+
+# Editor/OS temp files
+*~
+*.swp
+
+# Core dumps
+core
